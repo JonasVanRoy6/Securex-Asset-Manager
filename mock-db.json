@@ -1,0 +1,131 @@
+{
+  "api": {
+    "assets": [
+      {
+        "id": 1,
+        "number": "A-001",
+        "brand": "Dell",
+        "model": "XPS 13",
+        "serialNumber": "SN12345",
+        "status": "NEW"
+      }
+    ],
+    "employees": [
+      {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john@example.com",
+        "employeeNumber": "E001",
+        "phoneNumber": "+31612345678",
+        "language": "ENGLISH"
+      }
+    ],
+    "asset-histories": [
+      {
+        "id": 1,
+        "assetId": 1,
+        "employeeId": 1,
+        "startDate": "2025-10-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "1",
+      "number": "A-001",
+      "brand": "Delll",
+      "model": "XPS 13",
+      "serialNumber": "SN12345",
+      "status": "NEW",
+      "purchaseDate": "",
+      "warantDate": "",
+      "comments": ""
+    },
+    {
+      "id": "0796",
+      "number": "A-002",
+      "brand": "HP",
+      "model": "XPS 14",
+      "serialNumber": "SN12346",
+      "purchaseDate": "2025-10-31",
+      "warantDate": "2025-11-05",
+      "status": "IN_USE",
+      "comments": ""
+    }
+  ],
+  "employees": [
+    {
+      "id": "1",
+      "name": "Jef",
+      "email": "jef@securex.com",
+      "employeeNumber": "E001",
+      "phoneNumber": "+32612345678",
+      "language": "ENGLISH"
+    },
+    {
+      "id": "b7c0",
+      "name": "Jonas Van Roy",
+      "email": "jonasvanroy6@gmail.com",
+      "employeeNumber": "E002",
+      "phoneNumber": "0471114028",
+      "language": "ENGLISH"
+    },
+    {
+      "id": "6d2f",
+      "name": "Zoë",
+      "email": "zoë@gmail.com",
+      "employeeNumber": "E003",
+      "phoneNumber": "0471114028",
+      "language": "SPANISH"
+    },
+    {
+      "id": "3a3b",
+      "name": "Emily",
+      "email": "emily@gmail.com",
+      "employeeNumber": "E004",
+      "phoneNumber": "047838930",
+      "language": "FRENCH"
+    }
+  ],
+  "asset-histories": [
+    {
+      "id": "66ab",
+      "assetId": 1,
+      "employeeId": 1,
+      "startDate": "2025-10-31",
+      "endDate": "2025-10-29T20:07:17.673Z"
+    },
+    {
+      "id": "cd45",
+      "assetId": 1,
+      "employeeId": 1,
+      "startDate": "2025-10-30",
+      "endDate": "2025-10-29T20:45:27.601Z"
+    },
+    {
+      "id": "8f27",
+      "assetId": "0796",
+      "employeeId": "b7c0",
+      "startDate": "2025-10-30"
+    },
+    {
+      "id": "1ee1",
+      "assetId": "1",
+      "employeeId": "6d2f",
+      "startDate": "2025-11-05"
+    },
+    {
+      "id": "fa62",
+      "assetId": "1",
+      "employeeId": "6d2f",
+      "startDate": "2025-11-08"
+    },
+    {
+      "id": "153f",
+      "assetId": "0796",
+      "employeeId": "3a3b",
+      "startDate": "2025-11-06"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "api": {
+    "assets": [
+      {
+        "id": 1,
+        "number": "A-001",
+        "brand": "Dell",
+        "model": "XPS 13",
+        "serialNumber": "SN12345",
+        "status": "NEW"
+      }
+    ],
+    "employees": [
+      {
+        "id": 1,
+        "name": "John Doe",
+        "email": "john@example.com",
+        "employeeNumber": "E001",
+        "phoneNumber": "+31612345678",
+        "language": "ENGLISH"
+      }
+    ],
+    "asset-histories": [
+      {
+        "id": 1,
+        "assetId": 1,
+        "employeeId": 1,
+        "startDate": "2025-10-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": 1,
+      "number": "A-001",
+      "brand": "Dell",
+      "model": "XPS 13",
+      "serialNumber": "SN12345",
+      "status": "NEW",
+      "purchaseDate": "",
+      "warantDate": "",
+      "comments": ""
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Jef",
+      "email": "jef@securex.com",
+      "employeeNumber": "E001",
+      "phoneNumber": "+32612345678",
+      "language": "ENGLISH"
+    },
+    {
+      "id": 2,
+      "name": "Jonas Van Roy",
+      "email": "jonasvanroy6@gmail.com",
+      "employeeNumber": "E002",
+      "phoneNumber": "0471114028",
+      "language": "ENGLISH"
+    }
+  ],
+  "asset-histories": [
+    {
+      "id": 1,
+      "assetId": 1,
+      "employeeId": 1,
+      "startDate": "2025-10-31T00:00:00.000Z",
+      "endDate": null
+    }
+  ]
+}
